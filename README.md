@@ -44,7 +44,7 @@
 | Total holdings (fund-of-fund units excluded) | CLP 81.2 tn | CLP 79.3 tn | +2.3% |  |
 | Foreign-currency assets hedged with US$ forwards | 12.5% | 11.8% | +0.7 pp |  |
 
-*Updated automatically on 2026-12-16 from the CMF files. CLP tn = CLP trillion (10^12). A note gives the month when an indicator lags the others.*
+*Updated automatically on 2026-12-26 from the CMF files. CLP tn = CLP trillion (10^12). A note gives the month when an indicator lags the others.*
 <!-- latest:end -->
 
 ## Findings, as of September 2026
